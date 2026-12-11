@@ -16,7 +16,6 @@ import lombok.RequiredArgsConstructor;
 @RestController
 @RequestMapping(value = "/auth")
 @RequiredArgsConstructor 
-
 public class AuthenticationController {
 
 	private final AuthenticationService authenticationService;
